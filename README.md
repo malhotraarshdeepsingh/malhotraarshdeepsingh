@@ -123,16 +123,18 @@ Currently exploring **Rust, AI engineering, semantic caching, and distributed sy
 
 ---
 
+
 ## GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=malhotraarshdeepsingh&show_icons=true&theme=default&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://streak-stats.demolab.com?user=malhotraarshdeepsingh&theme=default&hide_border=true" alt="GitHub streak" />
+  <img height="170" src="./profile/stats.svg" alt="GitHub Statistics" />
+  <img height="170" src="https://streak-stats.demolab.com?user=malhotraarshdeepsingh&theme=default&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malhotraarshdeepsingh&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Most used languages" />
+  <img height="165" src="./profile/top-langs.svg" alt="Most Used Languages" />
 </p>
+
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/malhotraarshdeepsingh?label=Followers&style=flat-square&color=0969da" alt="GitHub followers" />
