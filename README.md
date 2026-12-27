@@ -1,160 +1,148 @@
-# Hi 👋, I'm Arshdeep Singh Malhotra</h2>
+<h1 align="center">Arshdeep Singh Malhotra</h1>
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arshdeep-singh-malhotra-421ba327b/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malhotraarshdeepsingh@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/arshdeep_singh_malhotra)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/channels/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)]()
-[![View My Resume](https://img.shields.io/badge/View%20My%20Resume-FF5722?style=for-the-badge&logo=readme&logoColor=white)]()
-
-</div>
-
----
-
-<div align="center">
-
-## 💻 Tech Stack
-
-  <div align="left">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="go logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-    <img width="12" />
-    <img src="https://raw.githubusercontent.com/detain/svg-logos/b02ee1ac30c7ff4757278337c95588b01ed0954b/svg/a/astrojs.svg" alt="astrojs" height="40"/>
-    <img width="12" />
-    <img src="https://upload.vectorlogo.zone/logos/solidjs/images/d514fbf4-e50a-4efa-933b-061bded05cd5.svg" alt="solidjs" height="40"/>
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-    <img width="12" />
-    <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" height="40"/>
-    <img width="12" />
-    <img src="https://raw.githubusercontent.com/gilbarbara/logos/29e8719bf78915c7a82a26a6c203f53c4cb8fff2/logos/cloudinary-icon.svg" alt="cloudinary" height="40"/> 
-    <img width="12" />
-    <img src="https://cdn.worldvectorlogo.com/logos/redis.svg" alt="redis" height="40"/>  
-    <img width="12" />
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" height="40"/> 
-    <img width="12" />
-    <img src="https://raw.githubusercontent.com/gilbarbara/logos/92bb74e98bca1ea1ad794442676ebc4e75038adc/logos/neon-icon.svg" alt="neonDB" height="40"/>
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="redux logo"  />
-    <img width="12" />
-    <img src="https://raw.githubusercontent.com/gilbarbara/logos/29e8719bf78915c7a82a26a6c203f53c4cb8fff2/logos/zod.svg" alt="zod" height="40"/>
-    <img width="12" />
-    <img src="https://raw.githubusercontent.com/cncf/landscape/9feca6bb7bd5765deb6108b2d426060d41b66916/hosted_logos/arcjet.svg" alt="arcjet" height="40"/> 
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-    <img width="12" />
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" height="40"/>
-    <img width="12" />
-    <img src="https://raw.githubusercontent.com/dochne/wappalyzer/953a28c681b9a0d829a81a1174ec14e975eee245/src/images/icons/shadcn-ui.svg" alt="shadcn" height="40"/>
-    <img width="12" />
-    <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" height="40"/> 
-    <img width="12" />
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" height="40"/>
-    <img width="12" />
-    <img src="https://cdn.worldvectorlogo.com/logos/threejs-1.svg" alt="threeJS" height="40"/>
-    <img width="12" />
-    <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/logos/slint-9tmujz5gqdbg4a2yp2koxj.png/slint-d6df35md657ngl52c6tt4s.png?_a=DAJFJtWIZAAC" alt="slint" height="40"/>
-    <img width="12" />
-    <img src="https://actix.rs/img/logo.png" alt="actix" height="40"/>
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="40" alt="graphql logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="40" alt="nginx logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/digitalocean/digitalocean-original.svg" height="40" alt="digitalocean logo"  />
-    <img width="12" />
-    <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" height="40"/> 
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/babel/babel-original.svg" height="40" alt="babel logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="40" alt="matlab logo"  />
-  </div>
-</div>
-
----
-
-<div align="center">
-  
-## 🌟 Featured Projects
-
-  <div align="left">
-  
-  - [LeetCode-buddy](https://github.com/malhotraarshdeepsingh/LeetCode-buddy) – Your coding partner for LeetCode practice
-  - [SecretSend](https://github.com/malhotraarshdeepsingh/SecretSend) – Securely share secrets, the easy way
-  - [DevTube_backend](https://github.com/malhotraarshdeepsingh/DevTube_backend) – Powering the backend for Youtube
-  - [RedioSync](https://github.com/malhotraarshdeepsingh/RedioSync) – Advanced Backend Practices to Scale Sync in Real-Time Applications
-  - [Coding Lang Detecter](https://github.com/malhotraarshdeepsingh/coding-language-detection) – Detect programming languages from code snippets
-  - [Rate Limiting Algo](https://github.com/malhotraarshdeepsingh/simulate-rate-limiting) – Implementing some rate limiting algorithms
-  - [Multi Tenant Blog App](https://github.com/malhotraarshdeepsingh/multi-tenant-blog-poc) – A proof‑of‑concept multi‑tenant blog platform
-  
-  </div>
-
-</div>
-
----
-
-<div align="center">
-
-## 📊 GitHub Analytics
-
-<img width="390" src="https://github-readme-stats.vercel.app/api?username=malhotraarshdeepsingh&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&border_radius=10" alt="readme stats" />
-<img width="390" src="https://streak-stats.demolab.com?user=malhotraarshdeepsingh&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=10&order=3" alt="streak stats"/>
-<img width="325" src="https://github-readme-stats.vercel.app/api/top-langs?username=malhotraarshdeepsingh&locale=en&hide_title=true&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false&order=2&border_radius=10&hide=Jupyter%20Notebook,css,html" alt="top langs" />
-
-</div>
-
----
-
-<div align="center">
-
-## 🏆 GitHub Trophies
 <p align="center">
-  <img width="800" src="https://github-profile-trophy.vercel.app?username=malhotraarshdeepsingh&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4"">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Developer;Backend+%26+Systems+Enthusiast;Exploring+AI+%26+Distributed+Systems;Building+Things+That+Scale." alt="Typing SVG" />
 </p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/malhotraarshdeepsingh"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/arshdeep-singh-malhotra-421ba327b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:malhotraarshdeepsingh@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.instagram.com/arshdeep_singh_malhotra"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://discord.com/channels/"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
+
+<p align="center"><em>Curious by nature. Engineer by practice. Builder by passion.</em></p>
 
 ---
 
-[![Arsh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=malhotraarshdeepsingh&bg_color=20232a&color=61dafb&line=61dafb&point=61dafb&area=true&hide_border=true)]()
+## About Me
+
+I'm a software developer interested in understanding how technology works beneath the surface and turning ideas into practical, well-engineered solutions.
+
+My interests span backend engineering, distributed systems, full-stack development, infrastructure, systems programming, and emerging AI technologies.
+
+- **Backend Engineering:** APIs, databases, caching, and application architecture.
+- **Systems Programming:** Low-level concepts, performance, and memory management.
+- **AI Engineering:** RAG pipelines, embeddings, semantic search, and intelligent applications.
+- **Full-Stack Development:** Building applications from frontend interfaces to backend infrastructure.
+- **Continuous Learning:** Exploring technologies through practical projects and experimentation.
+
+Currently exploring **Rust, AI engineering, semantic caching, and distributed systems**.
+
+---
+
+## Tech Stack
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h3>Languages</h3>
+      <img src="https://skillicons.dev/icons?i=c,cpp,go,python,js,ts,rust,bash&theme=light" alt="C, C++, Go, Python, JavaScript, TypeScript, Rust, Bash" />
+    </td>
+    <td width="50%" align="center">
+      <h3>Frontend</h3>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,astro,solidjs,redux,html,css,tailwind,bootstrap&theme=light" alt="React, Next.js, Astro, SolidJS, Redux, HTML, CSS, Tailwind, Bootstrap" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h3>Backend & Frameworks</h3>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,actix,graphql&theme=light" alt="Node.js, Express, FastAPI, Django, Actix, GraphQL" />
+    </td>
+    <td width="50%" align="center">
+      <h3>Databases & Storage</h3>
+      <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,firebase,supabase&theme=light" alt="MongoDB, PostgreSQL, Redis, Firebase, Supabase" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h3>Cloud & DevOps</h3>
+      <img src="https://skillicons.dev/icons?i=docker,aws,azure,nginx,cloudflare,githubactions&theme=light" alt="Docker, AWS, Azure, Nginx, Cloudflare, GitHub Actions" />
+    </td>
+    <td width="50%" align="center">
+      <h3>Developer Tools</h3>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,androidstudio,matlab&theme=light" alt="Git, GitHub, VS Code, Figma, Postman, Android Studio, MATLAB" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/malhotraarshdeepsingh/LeetCode-buddy">LeetCode Buddy</a></h3>
+      A coding companion for LeetCode practice.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/malhotraarshdeepsingh/SecretSend">SecretSend</a></h3>
+      Securely share sensitive information.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/malhotraarshdeepsingh/RedioSync">RedioSync</a></h3>
+      Exploring scalable synchronization in real-time applications.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/malhotraarshdeepsingh/DevTube_backend">DevTube Backend</a></h3>
+      Backend implementation for a video-sharing platform.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/malhotraarshdeepsingh/coding-language-detection">Coding Language Detector</a></h3>
+      Detect programming languages from code snippets.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/malhotraarshdeepsingh/simulate-rate-limiting">Rate Limiting Algorithms</a></h3>
+      Implementations and simulations of rate-limiting algorithms.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/malhotraarshdeepsingh/multi-tenant-blog-poc">Multi-Tenant Blog</a></h3>
+      A proof of concept for a multi-tenant blogging platform.
+    </td>
+    <td width="50%" valign="top">
+      <h3>More in progress</h3>
+      Exploring backend systems, AI engineering, and developer tooling.
+    </td>
+  </tr>
+</table>
+
+---
+
+## GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=malhotraarshdeepsingh&show_icons=true&theme=default&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://streak-stats.demolab.com?user=malhotraarshdeepsingh&theme=default&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malhotraarshdeepsingh&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/malhotraarshdeepsingh?label=Followers&style=flat-square&color=0969da" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/malhotraarshdeepsingh?affiliations=OWNER&label=Stars&style=flat-square&color=0969da" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/repo-count/malhotraarshdeepsingh?label=Public%20repositories&style=flat-square&color=0969da" alt="Public repositories" />
+</p>
+
+
+---
+
+<p align="center">
+  <strong>Thanks for stopping by!</strong><br />
+  <sub>Keep learning. Keep building. Keep exploring.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/malhotraarshdeepsingh?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
+  </a>
+</p>
