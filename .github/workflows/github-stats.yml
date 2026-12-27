@@ -29,7 +29,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=malhotraarshdeepsingh&layout=compact&theme=default&langs_count=8
+          options: username=malhotraarshdeepsingh&layout=compact&theme=default&langs_count=8&hide=Jupyter%20Notebook
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
