@@ -81,67 +81,75 @@ Currently exploring **Rust, AI engineering, semantic caching, and distributed sy
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/malhotraarshdeepsingh/LeetCode-buddy">LeetCode Buddy</a></h3>
-      A coding companion for LeetCode practice.
+      <h3><a href="https://github.com/malhotraarshdeepsingh/VeriFlow">VeriFlow</a></h3>
+      AI-assisted KYC/KYB document verification with image quality analysis, document classification, OCR and cross-document validation.
+      <br/><sub>Python · YOLO · PaddleOCR · OpenCV</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/malhotraarshdeepsingh/SecretSend">SecretSend</a></h3>
-      Securely share sensitive information.
+      <h3><a href="https://github.com/malhotraarshdeepsingh/SemCache">SemCache</a></h3>
+      Semantic caching for RAG applications using local embeddings and Redis vector search to reuse responses for semantically similar queries.
+      <br/><sub>Node.js · Redis · Hugging Face · LangChain</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/malhotraarshdeepsingh/RedioSync">RedioSync</a></h3>
-      Exploring scalable synchronization in real-time applications.
+      Real-time collaborative state synchronization across multiple clients using Redis Pub/Sub, Socket.IO and distributed server communication. Explores horizontal scaling, stateless socket authentication and low-latency updates.
+      <br/><sub>Node.js · Express · Socket.IO · Redis</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/malhotraarshdeepsingh/DevTube_backend">DevTube Backend</a></h3>
-      Backend implementation for a video-sharing platform.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/malhotraarshdeepsingh/coding-language-detection">Coding Language Detector</a></h3>
-      Detect programming languages from code snippets.
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/malhotraarshdeepsingh/simulate-rate-limiting">Rate Limiting Algorithms</a></h3>
-      Implementations and simulations of rate-limiting algorithms.
+      YouTube-inspired backend supporting authentication, video publishing, comments, likes, subscriptions, playlists and tweets. Implements JWT authentication, media uploads and MongoDB aggregation pipelines.
+      <br/><sub>Node.js · Express · MongoDB · Mongoose · JWT · Cloudinary</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/malhotraarshdeepsingh/multi-tenant-blog-poc">Multi-Tenant Blog</a></h3>
-      A proof of concept for a multi-tenant blogging platform.
+      A multi-tenant blogging platform proof of concept exploring tenant isolation and subdomain-based blog experiences, allowing different tenants to have their own dedicated publishing interfaces.
+      <br/><sub>Multi-Tenancy · Subdomains · Web Development</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/malhotraarshdeepsingh/SecretSend">SecretSend</a></h3>
+      AI-powered anonymous messaging application with Gemini-generated message suggestions, authentication, email verification and secure message delivery. Includes spam protection and validated user inputs.
+      <br/><sub>Next.js · MongoDB · Gemini AI · NextAuth · Resend · Arcjet</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/malhotraarshdeepsingh/LeetCode-buddy">LeetCode Buddy</a></h3>
+      A coding companion designed to support LeetCode practice, providing a dedicated interface and assistance during problem-solving sessions.
+      <br/><sub>Coding Tools · Problem Solving · Developer Productivity</sub>
     </td>
     <td width="50%" valign="top">
       <h3>More in progress</h3>
-      Exploring backend systems, AI engineering, and developer tooling.
+      Exploring backend architecture, AI infrastructure, distributed systems and developer tooling through new experiments and engineering projects.
     </td>
   </tr>
 </table>
 
 ---
 
-
 ## GitHub Analytics
 
-<p align="center">
-  <img height="170" src="./profile/stats.svg" alt="GitHub Statistics" />
-  <img height="170" src="https://streak-stats.demolab.com?user=malhotraarshdeepsingh&theme=default&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+<table>
+  <tr>
+    <td width="33.33%" align="center" valign="middle">
+      <img width="100%" src="./profile/stats.svg" alt="GitHub Statistics" />
+    </td>
+    <td width="33.33%" align="center" valign="middle">
+      <img width="100%" src="https://streak-stats.demolab.com?user=malhotraarshdeepsingh&theme=default&hide_border=true&card_width=330" alt="GitHub Contribution Streak" />
+    </td>
+    <td width="33.33%" align="center" valign="middle">
+      <img width="100%" src="./profile/top-langs.svg" alt="Most Used Languages" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img height="165" src="./profile/top-langs.svg" alt="Most Used Languages" />
+  <img src="https://img.shields.io/github/followers/malhotraarshdeepsingh?label=Followers&style=for-the-badge&color=0969da" />
+  <img src="https://img.shields.io/github/stars/malhotraarshdeepsingh?affiliations=OWNER&label=Stars&style=for-the-badge&color=0969da" />
 </p>
-
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/malhotraarshdeepsingh?label=Followers&style=flat-square&color=0969da" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/malhotraarshdeepsingh?affiliations=OWNER&label=Stars&style=flat-square&color=0969da" alt="GitHub stars" />
-  <img src="https://img.shields.io/github/repo-count/malhotraarshdeepsingh?label=Public%20repositories&style=flat-square&color=0969da" alt="Public repositories" />
-</p>
-
 
 ---
 
