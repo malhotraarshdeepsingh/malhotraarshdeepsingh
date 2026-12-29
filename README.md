@@ -45,7 +45,7 @@ A timeline of projects, experiments and the technologies I've explored along the
 
 <p align="center">
   <img
-    src="./assets/engineering-journey.svg"
+    src="diagram.svg"
     width="100%"
     alt="My Engineering Journey"
   />
