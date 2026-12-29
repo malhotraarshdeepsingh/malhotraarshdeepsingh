@@ -39,6 +39,19 @@ Currently exploring **Rust, AI engineering, semantic caching, and distributed sy
 
 ---
 
+
+## My Engineering Journey
+A timeline of projects, experiments and the technologies I've explored along the way.
+
+<p align="center">
+  <img
+    src="./assets/engineering-journey.svg"
+    width="100%"
+    alt="My Engineering Journey"
+  />
+</p>
+---
+
 ## Tech Stack
 
 <table>
